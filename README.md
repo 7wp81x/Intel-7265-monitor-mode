@@ -1,5 +1,7 @@
 # Wi-Fi Packet Capture with Intel Wireless 7265 on Linux Mint
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+
 This repository documents a successful setup for capturing Wi-Fi packets, including EAPOL handshakes, using the Intel Wireless 7265 adapter in monitor mode on Linux Mint. The goal is to demonstrate how to use this adapter for educational Wi-Fi analysis (e.g., capturing WPA handshakes) on your own network, without any driver modifications. All tests were performed ethically on my personal network.
 
 ## Hardware and Software Setup
@@ -140,3 +142,6 @@ This setup can be extended to:
 ## Disclaimer
 This project is for **educational purposes only**. Wi-Fi packet capture and injection must be performed only on networks you own or have explicit permission to test. Unauthorized use is illegal and unethical.
 
+## License
+
+MIT — see [LICENSE](LICENSE).
